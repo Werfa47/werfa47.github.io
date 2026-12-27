@@ -27,6 +27,7 @@ layout: default
 
   {% if page.technologies %}
     <h2>Technologies.</h2>
+
     <div class="tech-list">
       {% for tech in page.technologies %}
         <span>{{ tech }}</span>
@@ -35,6 +36,7 @@ layout: default
   {% endif %}
 
   <div class="project-actions">
+
     {% if page.external_url %}
       <a class="button primary"
          href="{{ page.external_url }}"
@@ -50,6 +52,7 @@ layout: default
         SOURCE CODE ↗
       </a>
     {% endif %}
+
   </div>
 
 </article>
