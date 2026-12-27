@@ -1,9 +1,11 @@
 ---
+layout: project
 title: "First Digital Experiment"
 category: "WEB"
 year: 2026
 description: "An experimental project exploring web design and digital aesthetics."
 image: "/assets/images/project-001.jpg"
+status: "COMPLETED"
 technologies:
   - HTML
   - CSS
