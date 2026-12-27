@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", () => {
   const filters = document.querySelectorAll(".filter");
   const cards = document.querySelectorAll(".project-card");
