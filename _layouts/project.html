@@ -1,0 +1,55 @@
+
+---
+layout: default
+---
+
+<article class="project-page">
+
+  <a class="back-link" href="{{ '/' | relative_url }}#projects">
+    ← BACK TO ARCHIVE
+  </a>
+
+  <div class="section-label">
+    PROJECT / {{ page.category }} / {{ page.year }}
+  </div>
+
+  <h1>{{ page.title }}<span>.</span></h1>
+
+  {% if page.image %}
+    <img class="project-cover"
+         src="{{ page.image | relative_url }}"
+         alt="{{ page.title }}">
+  {% endif %}
+
+  <div class="project-description">
+    {{ content }}
+  </div>
+
+  {% if page.technologies %}
+    <h2>Technologies.</h2>
+    <div class="tech-list">
+      {% for tech in page.technologies %}
+        <span>{{ tech }}</span>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  <div class="project-actions">
+    {% if page.external_url %}
+      <a class="button primary"
+         href="{{ page.external_url }}"
+         target="_blank" rel="noopener">
+        LIVE PROJECT ↗
+      </a>
+    {% endif %}
+
+    {% if page.github_url %}
+      <a class="button secondary"
+         href="{{ page.github_url }}"
+         target="_blank" rel="noopener">
+        SOURCE CODE ↗
+      </a>
+    {% endif %}
+  </div>
+
+</article>
