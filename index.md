@@ -33,15 +33,6 @@ title: Home
     </div>
   </div>
 
-  <div class="hero-bottomline">
-    <span class="hero-coordinate">51° // DIGITAL DREAMSCAPE</span>
-    <span>✦ ENDLESS EXPERIMENTATION ✦</span>
-  </div>
-</section>
-
-<section class="content-section archive-section" id="projects">
-  <div class="section-label"><span>01</span> / THE COLLECTION <span class="label-rule"></span> <small>DATABASE ACCESS: GRANTED</small></div>
-
   <div class="archive-heading">
     <div>
       <p class="micro-label">PERSONAL DATABASE // PROJECT INDEX</p>
