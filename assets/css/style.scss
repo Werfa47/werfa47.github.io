@@ -1473,3 +1473,107 @@ footer a {
   .dossier-heading { align-items:flex-start; }
   .project-page-topline { align-items:flex-start; flex-direction:column; }
 }
+
+
+/* =========================================
+   TYPOGRAPHY UPGRADE
+========================================= */
+
+body {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  letter-spacing: 0.2px;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.brand,
+.system-strip,
+.bottom-system-line,
+.section-label,
+.hero-meta,
+.hero-bottomline,
+.eyebrow,
+.micro-label,
+.archive-toolbar,
+.project-meta,
+.project-counter small,
+.filter,
+.window-title,
+.image-index,
+.entry-status,
+.project-link,
+.panel-heading,
+.project-facts small,
+.project-facts strong,
+.project-page-topline,
+.project-endline,
+.terminal-prompt {
+  font-family: 'Share Tech Mono', monospace;
+}
+
+/* Small labels become easier to read */
+.system-strip,
+.bottom-system-line,
+.section-label,
+.archive-toolbar,
+.project-meta,
+.entry-status,
+.project-link,
+.panel-heading,
+.project-page-topline {
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.project-counter small,
+.project-facts small,
+.window-title,
+.image-index {
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.filter {
+  font-size: 12px;
+}
+
+.project-info p,
+.description,
+.archive-description,
+.project-description p,
+.project-description li {
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.project-info h3 {
+  font-size: 22px;
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+  }
+
+  .system-strip,
+  .bottom-system-line,
+  .section-label,
+  .project-meta,
+  .panel-heading {
+    font-size: 10px;
+  }
+
+  .project-info p,
+  .description,
+  .project-description p,
+  .project-description li {
+    font-size: 15px;
+  }
+}
+
