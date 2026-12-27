@@ -11,7 +11,7 @@ technologies:
   - CSS
   - JavaScript
 external_url: "https://example.com"
-github_url: "https://github.com/werfa47"
+github_url: "[https://github.com/werfa47](https://github.com/Werfa47/werfa47.github.io)"
 ---
 
 ## About the project
