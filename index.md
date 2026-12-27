@@ -1,93 +1,97 @@
 
 ---
 layout: default
-title: Werfach — Digital Dreamscape
+title: Home
 ---
 
-<div class="site-shell">
+<section class="hero">
+  <div class="section-label">PERSONAL PROJECT ARCHIVE / 2026</div>
 
-  <header class="topbar">
-    <a class="brand" href="/">WERFACH<span>®</span></a>
-    <nav>
-      <a href="#about">ABOUT</a>
-      <a href="#projects">PROJECTS</a>
-      <a href="#contact">CONTACT</a>
-    </nav>
-  </header>
+  <h1>WERFACH<span>.</span></h1>
 
-  <main>
-    <section class="hero">
-      <div class="hero-meta">
-        <span>PERSONAL DIGITAL SPACE</span>
-        <span>EST. 2026</span>
-      </div>
+  <p class="subtitle">
+    A collection of projects, experiments and digital creations.
+  </p>
 
-      <div class="hero-content">
-        <div class="orb">✳</div>
-        <p class="eyebrow">WELCOME TO MY LITTLE CORNER OF THE INTERNET</p>
-        <h1>WERFACH<span>.</span></h1>
-        <p class="subtitle">
-          Lost somewhere between reality and cyberspace.
+  <a class="button primary" href="#projects">
+    EXPLORE ARCHIVE ↓
+  </a>
+</section>
+
+<section id="projects" class="content-section">
+
+  <div class="section-label">01 / THE COLLECTION</div>
+
+  <h2>Project <span>Archive.</span></h2>
+
+  <div class="filters">
+    <button class="filter active" data-filter="ALL">ALL</button>
+    <button class="filter" data-filter="WEB">WEB</button>
+    <button class="filter" data-filter="SOFTWARE">SOFTWARE</button>
+    <button class="filter" data-filter="GRAPHICS">GRAPHICS</button>
+    <button class="filter" data-filter="PHOTOGRAPHY">PHOTOGRAPHY</button>
+    <button class="filter" data-filter="OTHER">OTHER</button>
+  </div>
+
+  <div class="project-grid">
+
+    {% assign projects = site.projects | sort: "year" | reverse %}
+
+    {% for project in projects %}
+
+    <article class="project-card"
+             data-category="{{ project.category | upcase }}">
+
+      <a href="{{ project.url | relative_url }}" class="project-image">
+        {% if project.image %}
+          <img src="{{ project.image | relative_url }}"
+               alt="{{ project.title }}"
+               loading="lazy">
+        {% else %}
+          <div class="image-placeholder">✳</div>
+        {% endif %}
+      </a>
+
+      <div class="project-info">
+
+        <div class="project-meta">
+          <span>{{ project.category }}</span>
+          <span>{{ project.year }}</span>
+        </div>
+
+        <h3>
+          <a href="{{ project.url | relative_url }}">
+            {{ project.title }}
+          </a>
+        </h3>
+
+        <p>
+          {{ project.description | default: project.excerpt | strip_html | truncate: 110 }}
         </p>
 
-        <div class="hero-actions">
-          <a class="button primary" href="#about">EXPLORE THE SITE ↘</a>
-          <a class="button secondary"
-             href="https://github.com/werfa47"
-             target="_blank" rel="noopener">GITHUB ↗</a>
-        </div>
+        <a class="project-link"
+           href="{{ project.url | relative_url }}">
+          EXPLORE PROJECT ↗
+        </a>
+
       </div>
+    </article>
 
-      <div class="hero-bottom">
-        <span>NO SIGNAL, JUST VIBES.</span>
-        <span>✦ &nbsp; DIGITAL DREAMSCAPE &nbsp; ✦</span>
-      </div>
-    </section>
+    {% endfor %}
 
-    <section class="content-section" id="about">
-      <div class="section-label">01 / INTRODUCTION</div>
-      <h2>A little bit <span>about me.</span></h2>
-      <p class="description">
-        Welcome to my personal corner of the internet.
-        This is a space for experiments, projects,
-        thoughts and everything in between.
-      </p>
-    </section>
+  </div>
 
-    <section class="content-section" id="projects">
-      <div class="section-label">02 / SELECTED WORK</div>
-      <h2>Things I've <span>created.</span></h2>
+  <p class="empty-message" hidden>
+    NO PROJECTS FOUND IN THIS CATEGORY.
+  </p>
 
-      <div class="project-grid">
-        <article class="project-card">
-          <span class="project-number">PROJECT_001</span>
-          <h3>Coming soon...</h3>
-          <p>Something is brewing in the digital void.</p>
-          <span class="project-status">IN DEVELOPMENT</span>
-        </article>
+</section>
 
-        <article class="project-card">
-          <span class="project-number">PROJECT_002</span>
-          <h3>Coming soon...</h3>
-          <p>Another fragment of my imagination.</p>
-          <span class="project-status">IN DEVELOPMENT</span>
-        </article>
-      </div>
-    </section>
-
-    <section class="content-section contact" id="contact">
-      <div class="section-label">03 / GET IN TOUCH</div>
-      <h2>Find me in the <span>void.</span></h2>
-      <a class="button primary"
-         href="https://github.com/werfa47"
-         target="_blank" rel="noopener">VISIT MY GITHUB ↗</a>
-    </section>
-  </main>
-
-  <footer>
-    <span>© 2026 WERFACH</span>
-    <span>MADE IN THE DIGITAL VOID ✦</span>
-    <a href="#">BACK TO TOP ↑</a>
-  </footer>
-
-</div>
+<section class="content-section about" id="about">
+  <div class="section-label">02 / ABOUT THE ARCHIVE</div>
+  <h2>My digital <span>universe.</span></h2>
+  <p class="description">
+    A personal collection of things I've created,
+    explored and experimented with.
+  </p>
+</section>
