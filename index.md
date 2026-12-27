@@ -34,7 +34,6 @@ title: Home
   </div>
 
   <div class="hero-bottomline">
-    <span>CREATED WITH CURIOSITY</span>
     <span class="hero-coordinate">51° // DIGITAL DREAMSCAPE</span>
     <span>✦ ENDLESS EXPERIMENTATION ✦</span>
   </div>
