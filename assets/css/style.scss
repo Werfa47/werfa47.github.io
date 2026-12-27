@@ -1577,3 +1577,90 @@ h1, h2, h3, h4 {
   }
 }
 
+/* === READABILITY IMPROVEMENTS === */
+
+body {
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+/* Основные подписи и метки */
+.system-strip,
+.bottom-system-line,
+.section-label,
+.archive-toolbar,
+.project-meta,
+.entry-status,
+.project-link,
+.panel-heading,
+.project-page-topline {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Самые мелкие элементы */
+.project-counter small,
+.project-facts small,
+.window-title,
+.image-index,
+.hero-meta,
+.hero-bottomline,
+.micro-label {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Кнопки и фильтры */
+.filter {
+  font-size: 14px;
+  padding: 8px 12px;
+}
+
+/* Текст внутри карточек */
+.project-info p,
+.description,
+.archive-description,
+.project-description p,
+.project-description li {
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* Заголовки карточек */
+.project-info h3 {
+  font-size: 24px;
+}
+
+/* Технические данные */
+.project-facts strong {
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 17px;
+  }
+
+  .system-strip,
+  .bottom-system-line,
+  .section-label,
+  .project-meta,
+  .panel-heading,
+  .entry-status {
+    font-size: 12px;
+  }
+
+  .project-counter small,
+  .project-facts small,
+  .window-title,
+  .image-index {
+    font-size: 11px;
+  }
+
+  .project-info p,
+  .description,
+  .project-description p,
+  .project-description li {
+    font-size: 16px;
+  }
+}
