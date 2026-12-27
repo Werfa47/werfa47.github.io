@@ -2,56 +2,59 @@
 layout: default
 ---
 
-<article class="project-page">
-
-  <a class="back-link" href="{{ '/' | relative_url }}#projects">
-    ← BACK TO ARCHIVE
-  </a>
-
-  <div class="section-label">
-    PROJECT / {{ page.category }} / {{ page.year }}
+<article class="project-page retro-project-page">
+  <div class="project-page-topline">
+    <a class="back-link" href="{{ '/' | relative_url }}#projects">← BACK TO ARCHIVE</a>
+    <span><i class="status-light"></i> RECORD OPEN</span>
   </div>
 
-  <h1>{{ page.title }}<span>.</span></h1>
-
-  {% if page.image %}
-    <img class="project-cover"
-         src="{{ page.image | relative_url }}"
-         alt="{{ page.title }}">
-  {% endif %}
-
-  <div class="project-description">
-    {{ content }}
-  </div>
-
-  {% if page.technologies %}
-    <h2>Technologies.</h2>
-
-    <div class="tech-list">
-      {% for tech in page.technologies %}
-        <span>{{ tech }}</span>
-      {% endfor %}
+  <div class="project-dossier">
+    <div class="dossier-heading">
+      <div class="section-label">PROJECT DOSSIER / {{ page.category }} / {{ page.year }}</div>
+      <div class="dossier-stamp">ARCHIVE<br>RECORD</div>
     </div>
-  {% endif %}
 
-  <div class="project-actions">
+    <h1>{{ page.title }}<span>.</span></h1>
 
-    {% if page.external_url %}
-      <a class="button primary"
-         href="{{ page.external_url }}"
-         target="_blank" rel="noopener">
-        LIVE PROJECT ↗
-      </a>
+    <div class="project-facts">
+      <div><small>CLASSIFICATION</small><strong>{{ page.category | default: "UNCLASSIFIED" }}</strong></div>
+      <div><small>YEAR</small><strong>{{ page.year | default: "—" }}</strong></div>
+      <div><small>STATUS</small><strong>{{ page.status | default: "ARCHIVED" }}</strong></div>
+    </div>
+
+    {% if page.image %}
+      <div class="project-cover-frame">
+        <div class="cover-frame-label"><span>FIG. 01</span><span>VISUAL DOCUMENTATION</span></div>
+        <img class="project-cover" src="{{ page.image | relative_url }}" alt="{{ page.title }}">
+      </div>
     {% endif %}
 
-    {% if page.github_url %}
-      <a class="button secondary"
-         href="{{ page.github_url }}"
-         target="_blank" rel="noopener">
-        SOURCE CODE ↗
-      </a>
+    <div class="project-description-panel">
+      <div class="panel-heading"><span>01 / PROJECT NOTES</span><span>README.TXT</span></div>
+      <div class="project-description">{{ content }}</div>
+    </div>
+
+    {% if page.technologies %}
+      <div class="project-tech-panel">
+        <div class="panel-heading"><span>02 / TECHNICAL DATA</span><span>STACK.LOG</span></div>
+        <h2>Technologies<span>.</span></h2>
+        <div class="tech-list">
+          {% for tech in page.technologies %}
+            <span>{{ tech }}</span>
+          {% endfor %}
+        </div>
+      </div>
     {% endif %}
 
+    <div class="project-actions">
+      {% if page.external_url %}
+        <a class="button primary" href="{{ page.external_url }}" target="_blank" rel="noopener">LAUNCH PROJECT ↗</a>
+      {% endif %}
+      {% if page.github_url %}
+        <a class="button secondary" href="{{ page.github_url }}" target="_blank" rel="noopener">SOURCE CODE ↗</a>
+      {% endif %}
+    </div>
   </div>
 
+  <div class="project-endline">END OF RECORD <span>✦</span> RETURN TO DIRECTORY WHEN READY_</div>
 </article>
