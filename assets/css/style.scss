@@ -1664,3 +1664,39 @@ body {
     font-size: 16px;
   }
 }
+
+/* === NAVIGATION & FOOTER TYPOGRAPHY === */
+
+/* Кнопки HOME, PROJECTS, ABOUT, GITHUB */
+.site-nav a,
+nav a {
+  font-size: 16px;
+  padding: 10px 14px;
+  letter-spacing: 1px;
+}
+
+/* Нижние надписи */
+footer {
+  font-size: 15px;
+  line-height: 1.8;
+  letter-spacing: 0.6px;
+}
+
+/* BACK TO TOP */
+footer a {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Для небольших экранов */
+@media (max-width: 600px) {
+  .site-nav a,
+  nav a {
+    font-size: 15px;
+  }
+
+  footer,
+  footer a {
+    font-size: 14px;
+  }
+}
