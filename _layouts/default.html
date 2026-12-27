@@ -3,34 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>
-    {% if page.title %}
-      {{ page.title }} — {{ site.title }}
-    {% else %}
-      {{ site.title }} — Project Archive
-    {% endif %}
-  </title>
-
+  <title>{% if page.title %}{{ page.title }} — {{ site.title }}{% else %}{{ site.title }} — Project Archive{% endif %}</title>
   <meta name="description" content="{{ site.description }}">
-
-  <link rel="stylesheet"
-        href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 
 <body>
-  <div class="site-shell">
+  <div class="site-shell" id="top">
+
+    <div class="system-strip">
+      <span><i class="status-light"></i> SYSTEM ONLINE</span>
+      <span>WERFACH ARCHIVE // EST. 2026</span>
+      <span class="system-version">SYS_VER 1.0.26</span>
+    </div>
 
     <header class="topbar">
       <a class="brand" href="{{ '/' | relative_url }}">
-        WERFACH<span>®</span>
+        WERFACH<span>®</span><small class="brand-sub">DIGITAL ARCHIVE</small>
       </a>
 
-      <nav>
+      <nav aria-label="Main navigation">
         <a href="{{ '/' | relative_url }}">HOME</a>
         <a href="{{ '/' | relative_url }}#projects">PROJECTS</a>
-        <a href="https://github.com/werfa47"
-           target="_blank" rel="noopener">GITHUB ↗</a>
+        <a href="{{ '/' | relative_url }}#about">ABOUT</a>
+        <a href="https://github.com/werfa47" target="_blank" rel="noopener">GITHUB ↗</a>
       </nav>
     </header>
 
@@ -38,11 +34,17 @@
       {{ content }}
     </main>
 
-    <footer>
+    <footer class="site-footer">
       <span>© 2026 WERFACH</span>
-      <span>PERSONAL PROJECT ARCHIVE ✦</span>
+      <span>PERSONAL PROJECT ARCHIVE <b>✦</b></span>
       <a href="#top">BACK TO TOP ↑</a>
     </footer>
+
+    <div class="bottom-system-line">
+      <span>CONNECTION: STABLE</span>
+      <span>THANK YOU FOR VISITING_</span>
+      <span>END OF TRANSMISSION</span>
+    </div>
 
   </div>
 
