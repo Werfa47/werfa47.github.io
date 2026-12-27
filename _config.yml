@@ -1,2 +1,18 @@
-theme: jekyll-theme-minimal
-title: Werfach homepage
+title: "Werfach"
+description: "Personal Project Archive"
+url: "https://werfa47.github.io"
+
+markdown: kramdown
+permalink: pretty
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "project"
