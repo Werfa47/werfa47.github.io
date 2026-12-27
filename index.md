@@ -34,7 +34,7 @@ title: Home
   </div>
 
 <section class="content-section archive-section" id="projects">
-  <div class="section-label"><span>01</span> / THE COLLECTION <span class="label-rule"></span> <small>DATABASE ACCESS: GRANTED</small></div>
+  <div class="section-label"><span>01</span> <span class="label-rule"></span>
 
   <div class="archive-heading">
     <div>
