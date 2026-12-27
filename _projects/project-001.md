@@ -1,1 +1,23 @@
+---
+title: "First Digital Experiment"
+category: "WEB"
+year: 2026
+description: "An experimental project exploring web design and digital aesthetics."
+image: "/assets/images/project-001.jpg"
+technologies:
+  - HTML
+  - CSS
+  - JavaScript
+external_url: "https://example.com"
+github_url: "https://github.com/werfa47"
+---
 
+## About the project
+
+This is my first project in the Werfach archive.
+
+A place to document ideas, experiments and development.
+
+## Development
+
+More information about this project will be added soon.
