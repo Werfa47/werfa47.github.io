@@ -41,7 +41,7 @@ title: Home
 </section>
 
 <section class="content-section archive-section" id="projects">
-  <div class="section-label"><span><span class="label-rule"></span> </div>
+  <div class="section-label"><span>01</span>  <span class="label-rule"></span> <small></small></div>
 
   <div class="archive-heading">
     <div>
